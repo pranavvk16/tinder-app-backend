@@ -16,37 +16,23 @@ class UserImageFactory extends Factory
      */
     public function definition(): array
     {
-        $unsplashImageUrls = [
-            'https://images.unsplash.com/photo-1524504388940-b1c1722653e1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=MnwzNjU2MTd8MHwxfGFsbHwxfHx8fHx8fHwxNjQyNzA4NDEz&ixlib=rb-1.2.1&q=80&w=1080',
-            'https://images.unsplash.com/photo-1534528741775-53994a69daeb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=MnwzNjU2MTd8MHwxfGFsbHwxfHx8fHx8fHwxNjQyNzA4NDEz&ixlib=rb-1.2.1&q=80&w=1080',
-            'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=MnwzNjU2MTd8MHwxfGFsbHwxfHx8fHx8fHwxNjQyNzA4NDEz&ixlib=rb-1.2.1&q=80&w=1080',
-            'https://images.unsplash.com/photo-1502823403493-85f7823f7734?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=MnwzNjU2MTd8MHwxfGFsbHwxfHx8fHx8fHwxNjQyNzA4NDEz&ixlib=rb-1.2.1&q=80&w=1080',
-            'https://images.unsplash.com/photo-1520854221257-18497a7605f6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=MnwzNjU2MTd8MHwxfGFsbHwxfHx8fHx8fHwxNjQyNzA4NDEz&ixlib=rb-1.2.1&q=80&w=1080',
-            'https://images.unsplash.com/photo-1529626465324-bd34a742a2af?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=MnwzNjU2MTd8MHwxfGFsbHwxfHx8fHx8fHwxNjQyNzA4NDEz&ixlib=rb-1.2.1&q=80&w=1080',
-            'https://images.unsplash.com/photo-1544005313-94ddf0286df2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=MnwzNjU2MTd8MHwxfGFsbHwxfHx8fHx8fHwxNjQyNzA4NDEz&ixlib=rb-1.2.1&q=80&w=1080',
-            'https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=MnwzNjU2MTd8MHwxfGFsbHwxfHx8fHx8fHwxNjQyNzA4NDEz&ixlib=rb-1.2.1&q=80&w=1080',
-            'https://images.unsplash.com/photo-1507003211169-e69adba4c202?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=MnwzNjU2MTd8MHwxfGFsbHwxfHx8fHx8fHwxNjQyNzA4NDEz&ixlib=rb-1.2.1&q=80&w=1080',
-            'https://images.unsplash.com/photo-1521572265502-d981882a1782?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=MnwzNjU2MTd8MHwxfGFsbHwxfHx8fHx8fHwxNjQyNzA4NDEz&ixlib=rb-1.2.1&q=80&w=1080',
-            'https://images.unsplash.com/photo-1503185912284-5271ff81b9a8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=MnwzNjU2MTd8MHwxfGFsbHwxfHx8fHx8fHwxNjQyNzA4NDEz&ixlib=rb-1.2.1&q=80&w=1080',
-            'https://images.unsplash.com/photo-1520341924639-6617a80b1e42?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=MnwzNjU2MTd8MHwxfGFsbHwxfHx8fHx8fHwxNjQyNzA4NDEz&ixlib=rb-1.2.1&q=80&w=1080',
-            'https://images.unsplash.com/photo-1502685104226-ee32379fef17?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=MnwzNjU2MTd8MHwxfGFsbHwxfHx8fHx8fHwxNjQyNzA4NDEz&ixlib=rb-1.2.1&q=80&w=1080',
-            'https://images.unsplash.com/photo-1517565495574-c276b1580251?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=MnwzNjU2MTd8MHwxfGFsbHwxfHx8fHx8fHwxNjQyNzA4NDEz&ixlib=rb-1.2.1&q=80&w=1080',
-            'https://images.unsplash.com/photo-1504257404746-10777e039b56?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=MnwzNjU2MTd8MHwxfGFsbHwxfHx8fHx8fHwxNjQyNzA4NDEz&ixlib=rb-1.2.1&q=80&w=1080',
-            'https://images.unsplash.com/photo-1519085360753-af02914f7107?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=MnwzNjU2MTd8MHwxfGFsbHwxfHx8fHx8fHwxNjQyNzA4NDEz&ixlib=rb-1.2.1&q=80&w=1080',
-            'https://images.unsplash.com/photo-1542909168-82c72e27b469?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=MnwzNjU2MTd8MHwxfGFsbHwxfHx8fHx8fHwxNjQyNzA4NDEz&ixlib=rb-1.2.1&q=80&w=1080',
-            'https://images.unsplash.com/photo-1520786015505-a3d21b7a2d4b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=MnwzNjU2MTd8MHwxfGFsbHwxfHx8fHx8fHwxNjQyNzA4NDEz&ixlib=rb-1.2.1&q=80&w=1080',
-            'https://images.unsplash.com/photo-1529111293708-412cc491b920?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=MnwzNjU2MTd8MHwxfGFsbHwxfHx8fHx8fHwxNjQyNzA4NDEz&ixlib=rb-1.2.1&q=80&w=1080',
-            'https://images.unsplash.com/photo-1519782806227-2c5e5261309f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=MnwzNjU2MTd8MHwxfGFsbHwxfHx8fHx8fHwxNjQyNzA4NDEz&ixlib=rb-1.2.1&q=80&w=1080',
-            'https://images.unsplash.com/photo-1521575218764-88aa3807b5a5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=MnwzNjU2MTd8MHwxfGFsbHwxfHx8fHx8fHwxNjQyNzA4NDEz&ixlib=rb-1.2.1&q=80&w=1080',
-            'https://images.unsplash.com/photo-1521228271037-3e11059f074d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=MnwzNjU2MTd8MHwxfGFsbHwxfHx8fHx8fHwxNjQyNzA4NDEz&ixlib=rb-1.2.1&q=80&w=1080',
-            'https://images.unsplash.com/photo-1533038590-e7379be9d4a2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=MnwzNjU2MTd8MHwxfGFsbHwxfHx8fHx8fHwxNjQyNzA4NDEz&ixlib=rb-1.2.1&q=80&w=1080',
-            'https://images.unsplash.com/photo-1507914715569-42b36b51d522?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=MnwzNjU2MTd8MHwxfGFsbHwxfHx8fHx8fHwxNjQyNzA4NDEz&ixlib=rb-1.2.1&q=80&w=1080',
-            'https://images.unsplash.com/photo-1502759683297-b2e1e3b7b257?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=MnwzNjU2MTd8MHwxfGFsbHwxfHx8fHx8fHwxNjQyNzA4NDEz&ixlib=rb-1.2.1&q=80&w=1080',
+        $curatedImageUrls = [
+            'https://encrypted-tbn0.gstatic.com/licensed-image?q=tbn:ANd9GcQAjoGvQdNyqxGmVLnr1pNAGV3OJD0b10uo-MyeaXxKwhh_u0I2XMHEsGHpLBD2gfuIbvQqhTGx1T3ecX0zHcvlJyAGURccGMutaCbqSwIRhWvYtJA',
+            'https://encrypted-tbn2.gstatic.com/licensed-image?q=tbn:ANd9GcTnlKfWkSLo_kcZ3az0a--it3DYZJeLFBQFoOyYUJeg-HGcpPe6dwJrZlrz_2Zcs7Ph2eotB52KnPpPWFMK0Vt54pysQUMQQ6elQ-pSxShQqwjBVvU',
+            'https://encrypted-tbn1.gstatic.com/licensed-image?q=tbn:ANd9GcQQqPbC0E1g8sZsUfKTzAlQ6rEySwyZ-bYid5xpv6QI4E45tS9ONSZ9E2OLiPUBIjoUjmCvrQwTad2TfO_ifwUMrX39XNvV3J1fE8PCN7q5xFmeeAk',
+            'https://img.freepik.com/premium-photo/fashion-model-beautiful-young-girl-dark-vintage-sunglasses-black-stylish-blazer-summer-windy-sunny-day-outdoors-beauty-urban-lady-poses-street-sunset_338491-9195.jpg',
+            'https://img.freepik.com/free-photo/portrait-young-attractive-emotional-girl-dressed-trendy-blue-denim-coat_1153-3942.jpg',
+            'https://img.freepik.com/premium-photo/portrait-young-woman_1048944-1301615.jpg',
+            'https://img.freepik.com/premium-photo/portrait-smiling-young-woman-standing-outdoors_1048944-21314658.jpg',
+            'https://img.freepik.com/premium-photo/portrait-businesswoman-smiling-while-standing-office_1048944-3282530.jpg',
+            'https://img.freepik.com/premium-photo/portrait-young-woman-standing-against-trees_1048944-15378070.jpg',
+            'https://img.freepik.com/premium-photo/portrait-woman-wearing-jacket-standing-street-city_1048944-13531748.jpg',
+            'https://img.freepik.com/free-photo/young-woman-sunglasses-hat-black-leather-jacket-posing-outdoor_231208-13405.jpg?ga=GA1.1.892301319.1764431539&semt=ais_hybrid&w=740&q=80',
         ];
 
         return [
             'user_id' => \App\Models\User::factory(),
-            'image_url' => $unsplashImageUrls[array_rand($unsplashImageUrls)],
+            'image_url' => $curatedImageUrls[array_rand($curatedImageUrls)],
             'order' => fake()->numberBetween(0, 5),
         ];
     }
